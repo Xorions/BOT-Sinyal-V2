@@ -10900,5 +10900,57 @@
       "tp2": 206.9544,
       "timestamp": "Monday, 30 Nov 2026, 13:35 WIB"
     }
+  ],
+  "2026-11-30 19:15": [
+    {
+      "symbol": "RPNWUSDT",
+      "base": "RPNW",
+      "action": "SELL",
+      "entry": 102.72,
+      "sl": 104.46624,
+      "tp1": 101.497632,
+      "tp2": 100.27526399999999,
+      "timestamp": "Monday, 30 Nov 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "base": "SOL",
+      "action": "SELL",
+      "entry": 70.9,
+      "sl": 72.1053,
+      "tp1": 70.05629,
+      "tp2": 69.21258000000002,
+      "timestamp": "Monday, 30 Nov 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RIDAUSDT",
+      "base": "RIDA",
+      "action": "SELL",
+      "entry": 142.27,
+      "sl": 144.68859,
+      "tp1": 140.576987,
+      "tp2": 138.88397400000002,
+      "timestamp": "Monday, 30 Nov 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RMSTRUSDT",
+      "base": "RMSTR",
+      "action": "SELL",
+      "entry": 79.4,
+      "sl": 81.15272999999999,
+      "tp1": 78.17308900000002,
+      "tp2": 76.94617800000003,
+      "timestamp": "Monday, 30 Nov 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RCOINUSDT",
+      "base": "RCOIN",
+      "action": "SELL",
+      "entry": 106.14,
+      "sl": 107.94438,
+      "tp1": 104.876934,
+      "tp2": 103.61386800000001,
+      "timestamp": "Monday, 30 Nov 2026, 19:05 WIB"
+    }
   ]
 }
