@@ -11004,5 +11004,57 @@
       "tp2": 92.416854,
       "timestamp": "Tuesday, 01 Dec 2026, 13:35 WIB"
     }
+  ],
+  "2026-12-01 19:16": [
+    {
+      "symbol": "RABTUSDT",
+      "base": "RABT",
+      "action": "SELL",
+      "entry": 105.95,
+      "sl": 107.75115000000001,
+      "tp1": 104.689195,
+      "tp2": 103.42839,
+      "timestamp": "Tuesday, 01 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RBRKBUSDT",
+      "base": "RBRKB",
+      "action": "SELL",
+      "entry": 572.75,
+      "sl": 582.48675,
+      "tp1": 565.934275,
+      "tp2": 559.1185499999999,
+      "timestamp": "Tuesday, 01 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RKMBUSDT",
+      "base": "RKMB",
+      "action": "SELL",
+      "entry": 107.2,
+      "sl": 109.0224,
+      "tp1": 105.92432,
+      "tp2": 104.64864,
+      "timestamp": "Tuesday, 01 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RAAPLUSDT",
+      "base": "RAAPL",
+      "action": "SELL",
+      "entry": 352.39,
+      "sl": 358.38063,
+      "tp1": 348.196559,
+      "tp2": 344.003118,
+      "timestamp": "Tuesday, 01 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RMCDUSDT",
+      "base": "RMCD",
+      "action": "SELL",
+      "entry": 274.35,
+      "sl": 279.01395,
+      "tp1": 270.0,
+      "tp2": 267.82047,
+      "timestamp": "Tuesday, 01 Dec 2026, 19:05 WIB"
+    }
   ]
 }
