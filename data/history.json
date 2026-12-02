@@ -11078,5 +11078,37 @@
       "tp2": 407.378022,
       "timestamp": "Wednesday, 02 Dec 2026, 13:35 WIB"
     }
+  ],
+  "2026-12-02 19:16": [
+    {
+      "symbol": "RMDTUSDT",
+      "base": "RMDT",
+      "action": "SELL",
+      "entry": 93.11,
+      "sl": 94.69287,
+      "tp1": 92.001991,
+      "tp2": 90.893982,
+      "timestamp": "Wednesday, 02 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RLQDUSDT",
+      "base": "RLQD",
+      "action": "SELL",
+      "entry": 102.7,
+      "sl": 104.44590000000001,
+      "tp1": 101.47787,
+      "tp2": 100.25573999999999,
+      "timestamp": "Wednesday, 02 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RHYGUSDT",
+      "base": "RHYG",
+      "action": "SELL",
+      "entry": 76.3,
+      "sl": 77.5971,
+      "tp1": 75.39202999999999,
+      "tp2": 74.48406,
+      "timestamp": "Wednesday, 02 Dec 2026, 19:05 WIB"
+    }
   ]
 }
