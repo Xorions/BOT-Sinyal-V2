@@ -11162,5 +11162,57 @@
       "tp2": 344.85241199999996,
       "timestamp": "Thursday, 03 Dec 2026, 13:35 WIB"
     }
+  ],
+  "2026-12-03 19:18": [
+    {
+      "symbol": "RALABUSDT",
+      "base": "RALAB",
+      "action": "SELL",
+      "entry": 205.02,
+      "sl": 209.51997428571428,
+      "tp1": 201.87001800000002,
+      "tp2": 198.72003600000002,
+      "timestamp": "Thursday, 03 Dec 2026, 19:06 WIB"
+    },
+    {
+      "symbol": "RUBERUSDT",
+      "base": "RUBER",
+      "action": "SELL",
+      "entry": 65.51,
+      "sl": 66.62367,
+      "tp1": 64.73043100000001,
+      "tp2": 63.95086200000001,
+      "timestamp": "Thursday, 03 Dec 2026, 19:06 WIB"
+    },
+    {
+      "symbol": "RISRGUSDT",
+      "base": "RISRG",
+      "action": "SELL",
+      "entry": 416.37,
+      "sl": 423.44829,
+      "tp1": 411.41519700000003,
+      "tp2": 406.460394,
+      "timestamp": "Thursday, 03 Dec 2026, 19:06 WIB"
+    },
+    {
+      "symbol": "RCOSTUSDT",
+      "base": "RCOST",
+      "action": "SELL",
+      "entry": 1078.34,
+      "sl": 1096.67178,
+      "tp1": 1065.507754,
+      "tp2": 1052.675508,
+      "timestamp": "Thursday, 03 Dec 2026, 19:06 WIB"
+    },
+    {
+      "symbol": "RMSFTUSDT",
+      "base": "RMSFT",
+      "action": "SELL",
+      "entry": 467.29,
+      "sl": 476.84626,
+      "tp1": 460.60061800000005,
+      "tp2": 453.9112360000001,
+      "timestamp": "Thursday, 03 Dec 2026, 19:06 WIB"
+    }
   ]
 }
