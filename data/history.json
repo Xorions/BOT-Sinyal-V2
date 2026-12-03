@@ -11110,5 +11110,57 @@
       "tp2": 74.48406,
       "timestamp": "Wednesday, 02 Dec 2026, 19:05 WIB"
     }
+  ],
+  "2026-12-03 13:45": [
+    {
+      "symbol": "RISRGUSDT",
+      "base": "RISRG",
+      "action": "SELL",
+      "entry": 420.0,
+      "sl": 427.14,
+      "tp1": 415.002,
+      "tp2": 410.004,
+      "timestamp": "Thursday, 03 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RKOUSDT",
+      "base": "RKO",
+      "action": "SELL",
+      "entry": 94.36,
+      "sl": 95.96412,
+      "tp1": 93.237116,
+      "tp2": 92.114232,
+      "timestamp": "Thursday, 03 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RCTASUSDT",
+      "base": "RCTAS",
+      "action": "SELL",
+      "entry": 222.18,
+      "sl": 225.95706,
+      "tp1": 219.536058,
+      "tp2": 216.892116,
+      "timestamp": "Thursday, 03 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RMSFTUSDT",
+      "base": "RMSFT",
+      "action": "SELL",
+      "entry": 474.15,
+      "sl": 482.21054999999996,
+      "tp1": 468.507615,
+      "tp2": 462.86523,
+      "timestamp": "Thursday, 03 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RHDUSDT",
+      "base": "RHD",
+      "action": "SELL",
+      "entry": 353.26,
+      "sl": 359.26542,
+      "tp1": 349.056206,
+      "tp2": 344.85241199999996,
+      "timestamp": "Thursday, 03 Dec 2026, 13:35 WIB"
+    }
   ]
 }
