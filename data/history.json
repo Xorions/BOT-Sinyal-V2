@@ -11266,5 +11266,47 @@
       "tp2": 277.87533,
       "timestamp": "Friday, 04 Dec 2026, 13:34 WIB"
     }
+  ],
+  "2026-12-04 19:17": [
+    {
+      "symbol": "RORCLUSDT",
+      "base": "RORCL",
+      "action": "SELL",
+      "entry": 100.99,
+      "sl": 103.53969,
+      "tp1": 99.20521699999999,
+      "tp2": 97.420434,
+      "timestamp": "Friday, 04 Dec 2026, 19:06 WIB"
+    },
+    {
+      "symbol": "RVWOUSDT",
+      "base": "RVWO",
+      "action": "SELL",
+      "entry": 54.45,
+      "sl": 55.37565,
+      "tp1": 53.80204500000001,
+      "tp2": 53.154090000000004,
+      "timestamp": "Friday, 04 Dec 2026, 19:06 WIB"
+    },
+    {
+      "symbol": "RARMUSDT",
+      "base": "RARM",
+      "action": "SELL",
+      "entry": 165.5,
+      "sl": 169.1563742857143,
+      "tp1": 162.940538,
+      "tp2": 160.38107599999998,
+      "timestamp": "Friday, 04 Dec 2026, 19:06 WIB"
+    },
+    {
+      "symbol": "RMSFTUSDT",
+      "base": "RMSFT",
+      "action": "SELL",
+      "entry": 454.89,
+      "sl": 462.62313,
+      "tp1": 449.476809,
+      "tp2": 444.06361799999996,
+      "timestamp": "Friday, 04 Dec 2026, 19:06 WIB"
+    }
   ]
 }
