@@ -11214,5 +11214,57 @@
       "tp2": 453.9112360000001,
       "timestamp": "Thursday, 03 Dec 2026, 19:06 WIB"
     }
+  ],
+  "2026-12-04 13:45": [
+    {
+      "symbol": "RMSUSDT",
+      "base": "RMS",
+      "action": "SELL",
+      "entry": 172.46,
+      "sl": 175.39182,
+      "tp1": 170.40772600000003,
+      "tp2": 168.355452,
+      "timestamp": "Friday, 04 Dec 2026, 13:34 WIB"
+    },
+    {
+      "symbol": "RAALUSDT",
+      "base": "RAAL",
+      "action": "SELL",
+      "entry": 12.41,
+      "sl": 12.62097,
+      "tp1": 12.262321,
+      "tp2": 12.114642,
+      "timestamp": "Friday, 04 Dec 2026, 13:34 WIB"
+    },
+    {
+      "symbol": "RIVVUSDT",
+      "base": "RIVV",
+      "action": "SELL",
+      "entry": 734.34,
+      "sl": 746.82378,
+      "tp1": 725.601354,
+      "tp2": 716.862708,
+      "timestamp": "Friday, 04 Dec 2026, 13:34 WIB"
+    },
+    {
+      "symbol": "RSPYMUSDT",
+      "base": "RSPYM",
+      "action": "SELL",
+      "entry": 85.98,
+      "sl": 87.44166,
+      "tp1": 84.956838,
+      "tp2": 83.933676,
+      "timestamp": "Friday, 04 Dec 2026, 13:34 WIB"
+    },
+    {
+      "symbol": "RTXNUSDT",
+      "base": "RTXN",
+      "action": "SELL",
+      "entry": 284.65,
+      "sl": 289.48904999999996,
+      "tp1": 281.26266499999997,
+      "tp2": 277.87533,
+      "timestamp": "Friday, 04 Dec 2026, 13:34 WIB"
+    }
   ]
 }
