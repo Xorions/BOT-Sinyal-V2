@@ -11360,5 +11360,57 @@
       "tp2": 30.184104,
       "timestamp": "Saturday, 05 Dec 2026, 13:34 WIB"
     }
+  ],
+  "2026-12-05 19:18": [
+    {
+      "symbol": "RQQQMUSDT",
+      "base": "RQQQM",
+      "action": "SELL",
+      "entry": 267.13,
+      "sl": 271.67121,
+      "tp1": 263.95115300000003,
+      "tp2": 260.772306,
+      "timestamp": "Saturday, 05 Dec 2026, 19:06 WIB"
+    },
+    {
+      "symbol": "RIVVUSDT",
+      "base": "RIVV",
+      "action": "SELL",
+      "entry": 727.63,
+      "sl": 739.99971,
+      "tp1": 718.971203,
+      "tp2": 710.3124059999999,
+      "timestamp": "Saturday, 05 Dec 2026, 19:06 WIB"
+    },
+    {
+      "symbol": "REEMUSDT",
+      "base": "REEM",
+      "action": "SELL",
+      "entry": 58.51,
+      "sl": 59.50467,
+      "tp1": 57.709,
+      "tp2": 57.117461999999996,
+      "timestamp": "Saturday, 05 Dec 2026, 19:06 WIB"
+    },
+    {
+      "symbol": "RNBISUSDT",
+      "base": "RNBIS",
+      "action": "SELL",
+      "entry": 99.1,
+      "sl": 100.7847,
+      "tp1": 97.92070999999999,
+      "tp2": 96.74141999999999,
+      "timestamp": "Saturday, 05 Dec 2026, 19:06 WIB"
+    },
+    {
+      "symbol": "RVRTUSDT",
+      "base": "RVRT",
+      "action": "SELL",
+      "entry": 186.77,
+      "sl": 189.94509000000002,
+      "tp1": 184.547437,
+      "tp2": 182.324874,
+      "timestamp": "Saturday, 05 Dec 2026, 19:06 WIB"
+    }
   ]
 }
