@@ -11308,5 +11308,57 @@
       "tp2": 444.06361799999996,
       "timestamp": "Friday, 04 Dec 2026, 19:06 WIB"
     }
+  ],
+  "2026-12-05 13:44": [
+    {
+      "symbol": "RVTIUSDT",
+      "base": "RVTI",
+      "action": "SELL",
+      "entry": 357.97,
+      "sl": 364.05549,
+      "tp1": 353.71015700000004,
+      "tp2": 349.45031400000005,
+      "timestamp": "Saturday, 05 Dec 2026, 13:34 WIB"
+    },
+    {
+      "symbol": "RDIAUSDT",
+      "base": "RDIA",
+      "action": "SELL",
+      "entry": 506.7,
+      "sl": 515.3139,
+      "tp1": 500.67026999999996,
+      "tp2": 494.64054,
+      "timestamp": "Saturday, 05 Dec 2026, 13:34 WIB"
+    },
+    {
+      "symbol": "RSNOWUSDT",
+      "base": "RSNOW",
+      "action": "SELL",
+      "entry": 287.79,
+      "sl": 293.84358000000003,
+      "tp1": 283.552494,
+      "tp2": 279.314988,
+      "timestamp": "Saturday, 05 Dec 2026, 13:34 WIB"
+    },
+    {
+      "symbol": "RSPYMUSDT",
+      "base": "RSPYM",
+      "action": "SELL",
+      "entry": 85.26,
+      "sl": 86.70942000000001,
+      "tp1": 84.245406,
+      "tp2": 83.230812,
+      "timestamp": "Saturday, 05 Dec 2026, 13:34 WIB"
+    },
+    {
+      "symbol": "RFXIUSDT",
+      "base": "RFXI",
+      "action": "SELL",
+      "entry": 30.92,
+      "sl": 31.44564,
+      "tp1": 30.552052000000003,
+      "tp2": 30.184104,
+      "timestamp": "Saturday, 05 Dec 2026, 13:34 WIB"
+    }
   ]
 }
