@@ -11516,5 +11516,57 @@
       "tp2": 3057.136254,
       "timestamp": "Sunday, 06 Dec 2026, 19:06 WIB"
     }
+  ],
+  "2026-12-07 13:46": [
+    {
+      "symbol": "RTRMBUSDT",
+      "base": "RTRMB",
+      "action": "SELL",
+      "entry": 54.4,
+      "sl": 55.324799999999996,
+      "tp1": 53.75264,
+      "tp2": 53.10528,
+      "timestamp": "Monday, 07 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RQQQUSDT",
+      "base": "RQQQ",
+      "action": "SELL",
+      "entry": 649.58,
+      "sl": 660.6228600000001,
+      "tp1": 641.849998,
+      "tp2": 634.119996,
+      "timestamp": "Monday, 07 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RTQQQUSDT",
+      "base": "RTQQQ",
+      "action": "SELL",
+      "entry": 48.24,
+      "sl": 49.168285714285716,
+      "tp1": 47.5902,
+      "tp2": 46.940400000000004,
+      "timestamp": "Monday, 07 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RSMHUSDT",
+      "base": "RSMH",
+      "action": "SELL",
+      "entry": 430.83,
+      "sl": 438.15411,
+      "tp1": 425.70312299999995,
+      "tp2": 420.57624599999997,
+      "timestamp": "Monday, 07 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RAVGOUSDT",
+      "base": "RAVGO",
+      "action": "SELL",
+      "entry": 312.4,
+      "sl": 317.71079999999995,
+      "tp1": 308.68244,
+      "tp2": 304.96488,
+      "timestamp": "Monday, 07 Dec 2026, 13:35 WIB"
+    }
   ]
 }
