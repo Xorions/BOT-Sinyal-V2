@@ -11672,5 +11672,57 @@
       "tp2": 133.49535,
       "timestamp": "Tuesday, 08 Dec 2026, 13:34 WIB"
     }
+  ],
+  "2026-12-08 19:14": [
+    {
+      "symbol": "RUBERUSDT",
+      "base": "RUBER",
+      "action": "SELL",
+      "entry": 63.62,
+      "sl": 64.70154,
+      "tp1": 62.862922,
+      "tp2": 62.105844000000005,
+      "timestamp": "Tuesday, 08 Dec 2026, 19:04 WIB"
+    },
+    {
+      "symbol": "RHYGUSDT",
+      "base": "RHYG",
+      "action": "SELL",
+      "entry": 76.2,
+      "sl": 77.4954,
+      "tp1": 75.29322,
+      "tp2": 74.38644000000001,
+      "timestamp": "Tuesday, 08 Dec 2026, 19:04 WIB"
+    },
+    {
+      "symbol": "RJNJUSDT",
+      "base": "RJNJ",
+      "action": "SELL",
+      "entry": 264.92,
+      "sl": 269.42364000000003,
+      "tp1": 261.767452,
+      "tp2": 258.61490399999997,
+      "timestamp": "Tuesday, 08 Dec 2026, 19:04 WIB"
+    },
+    {
+      "symbol": "RNBISUSDT",
+      "base": "RNBIS",
+      "action": "SELL",
+      "entry": 96.15,
+      "sl": 97.90524,
+      "tp1": 93.69266400000001,
+      "tp2": 92.94,
+      "timestamp": "Tuesday, 08 Dec 2026, 19:04 WIB"
+    },
+    {
+      "symbol": "RCTASUSDT",
+      "base": "RCTAS",
+      "action": "SELL",
+      "entry": 218.78,
+      "sl": 222.49926,
+      "tp1": 216.17651800000002,
+      "tp2": 213.573036,
+      "timestamp": "Tuesday, 08 Dec 2026, 19:04 WIB"
+    }
   ]
 }
