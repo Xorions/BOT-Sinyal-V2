@@ -11620,5 +11620,57 @@
       "tp2": 226.60152130000006,
       "timestamp": "Monday, 07 Dec 2026, 19:06 WIB"
     }
+  ],
+  "2026-12-08 13:44": [
+    {
+      "symbol": "RLINUSDT",
+      "base": "RLIN",
+      "action": "SELL",
+      "entry": 523.58,
+      "sl": 532.48086,
+      "tp1": 517.3493980000001,
+      "tp2": 511.1187960000001,
+      "timestamp": "Tuesday, 08 Dec 2026, 13:34 WIB"
+    },
+    {
+      "symbol": "RSYKUSDT",
+      "base": "RSYK",
+      "action": "SELL",
+      "entry": 312.28,
+      "sl": 317.58876,
+      "tp1": 305.08,
+      "tp2": 304.84773599999994,
+      "timestamp": "Tuesday, 08 Dec 2026, 13:34 WIB"
+    },
+    {
+      "symbol": "RDVNUSDT",
+      "base": "RDVN",
+      "action": "SELL",
+      "entry": 43.1,
+      "sl": 43.8327,
+      "tp1": 42.58711,
+      "tp2": 42.07422,
+      "timestamp": "Tuesday, 08 Dec 2026, 13:34 WIB"
+    },
+    {
+      "symbol": "RTMUSUSDT",
+      "base": "RTMUS",
+      "action": "SELL",
+      "entry": 168.0,
+      "sl": 170.856,
+      "tp1": 166.0008,
+      "tp2": 164.0016,
+      "timestamp": "Tuesday, 08 Dec 2026, 13:34 WIB"
+    },
+    {
+      "symbol": "RTJXUSDT",
+      "base": "RTJX",
+      "action": "SELL",
+      "entry": 136.75,
+      "sl": 139.07475,
+      "tp1": 135.12267500000002,
+      "tp2": 133.49535,
+      "timestamp": "Tuesday, 08 Dec 2026, 13:34 WIB"
+    }
   ]
 }
