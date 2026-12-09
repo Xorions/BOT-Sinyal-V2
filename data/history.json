@@ -11724,5 +11724,57 @@
       "tp2": 213.573036,
       "timestamp": "Tuesday, 08 Dec 2026, 19:04 WIB"
     }
+  ],
+  "2026-12-09 13:45": [
+    {
+      "symbol": "RMUBUSDT",
+      "base": "RMUB",
+      "action": "SELL",
+      "entry": 102.66,
+      "sl": 104.40522,
+      "tp1": 101.438346,
+      "tp2": 100.216692,
+      "timestamp": "Wednesday, 09 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RNKEUSDT",
+      "base": "RNKE",
+      "action": "SELL",
+      "entry": 34.2,
+      "sl": 34.781400000000005,
+      "tp1": 33.79302,
+      "tp2": 33.38604,
+      "timestamp": "Wednesday, 09 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RMDTUSDT",
+      "base": "RMDT",
+      "action": "SELL",
+      "entry": 93.59,
+      "sl": 95.18103,
+      "tp1": 92.476279,
+      "tp2": 91.36255799999999,
+      "timestamp": "Wednesday, 09 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RCVSUSDT",
+      "base": "RCVS",
+      "action": "SELL",
+      "entry": 83.11,
+      "sl": 84.52287,
+      "tp1": 82.120991,
+      "tp2": 81.13198200000001,
+      "timestamp": "Wednesday, 09 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RGEVUSDT",
+      "base": "RGEV",
+      "action": "SELL",
+      "entry": 726.39,
+      "sl": 738.73863,
+      "tp1": 717.745959,
+      "tp2": 709.1019180000001,
+      "timestamp": "Wednesday, 09 Dec 2026, 13:35 WIB"
+    }
   ]
 }
