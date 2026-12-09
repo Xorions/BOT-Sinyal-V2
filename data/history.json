@@ -11776,5 +11776,57 @@
       "tp2": 709.1019180000001,
       "timestamp": "Wednesday, 09 Dec 2026, 13:35 WIB"
     }
+  ],
+  "2026-12-09 19:15": [
+    {
+      "symbol": "RMELIUSDT",
+      "base": "RMELI",
+      "action": "SELL",
+      "entry": 1459.68,
+      "sl": 1484.49456,
+      "tp1": 1424.9396160000001,
+      "tp2": 1411.0,
+      "timestamp": "Wednesday, 09 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RJNJUSDT",
+      "base": "RJNJ",
+      "action": "SELL",
+      "entry": 268.17,
+      "sl": 272.72889000000004,
+      "tp1": 264.978777,
+      "tp2": 261.787554,
+      "timestamp": "Wednesday, 09 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RRSPUSDT",
+      "base": "RRSP",
+      "action": "SELL",
+      "entry": 217.03,
+      "sl": 220.71951,
+      "tp1": 214.447343,
+      "tp2": 211.86468599999998,
+      "timestamp": "Wednesday, 09 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RCBUSDT",
+      "base": "RCB",
+      "action": "SELL",
+      "entry": 376.2,
+      "sl": 382.5954,
+      "tp1": 371.72321999999997,
+      "tp2": 367.24644,
+      "timestamp": "Wednesday, 09 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RPEPUSDT",
+      "base": "RPEP",
+      "action": "SELL",
+      "entry": 137.22,
+      "sl": 139.55274,
+      "tp1": 135.587082,
+      "tp2": 133.954164,
+      "timestamp": "Wednesday, 09 Dec 2026, 19:05 WIB"
+    }
   ]
 }
