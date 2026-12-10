@@ -11828,5 +11828,57 @@
       "tp2": 133.954164,
       "timestamp": "Wednesday, 09 Dec 2026, 19:05 WIB"
     }
+  ],
+  "2026-12-10 13:46": [
+    {
+      "symbol": "RGOOGUSDT",
+      "base": "RGOOG",
+      "action": "SELL",
+      "entry": 276.91,
+      "sl": 281.61747,
+      "tp1": 273.614771,
+      "tp2": 270.319542,
+      "timestamp": "Thursday, 10 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RMSUSDT",
+      "base": "RMS",
+      "action": "SELL",
+      "entry": 167.5,
+      "sl": 170.3475,
+      "tp1": 165.50675,
+      "tp2": 163.5135,
+      "timestamp": "Thursday, 10 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RMDTUSDT",
+      "base": "RMDT",
+      "action": "SELL",
+      "entry": 92.68,
+      "sl": 94.25556,
+      "tp1": 91.57710800000001,
+      "tp2": 90.47421600000001,
+      "timestamp": "Thursday, 10 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RWFCUSDT",
+      "base": "RWFC",
+      "action": "SELL",
+      "entry": 79.0,
+      "sl": 80.343,
+      "tp1": 78.0599,
+      "tp2": 77.1198,
+      "timestamp": "Thursday, 10 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RGOOGLUSDT",
+      "base": "RGOOGL",
+      "action": "SELL",
+      "entry": 280.4,
+      "sl": 285.16679999999997,
+      "tp1": 277.06324,
+      "tp2": 273.72648,
+      "timestamp": "Thursday, 10 Dec 2026, 13:35 WIB"
+    }
   ]
 }
