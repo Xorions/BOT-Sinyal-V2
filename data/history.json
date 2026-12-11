@@ -11932,5 +11932,57 @@
       "tp2": 491.58503400000006,
       "timestamp": "Thursday, 10 Dec 2026, 19:06 WIB"
     }
+  ],
+  "2026-12-11 13:47": [
+    {
+      "symbol": "RVLOUSDT",
+      "base": "RVLO",
+      "action": "SELL",
+      "entry": 343.38,
+      "sl": 349.21746,
+      "tp1": 339.293778,
+      "tp2": 335.20755599999995,
+      "timestamp": "Friday, 11 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RVZUSDT",
+      "base": "RVZ",
+      "action": "SELL",
+      "entry": 48.04,
+      "sl": 48.85668,
+      "tp1": 47.468324,
+      "tp2": 46.896648,
+      "timestamp": "Friday, 11 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RBRKBUSDT",
+      "base": "RBRKB",
+      "action": "SELL",
+      "entry": 564.0,
+      "sl": 573.588,
+      "tp1": 557.2884,
+      "tp2": 550.5768,
+      "timestamp": "Friday, 11 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RAPHUSDT",
+      "base": "RAPH",
+      "action": "SELL",
+      "entry": 72.79,
+      "sl": 74.222,
+      "tp1": 71.78760000000001,
+      "tp2": 70.78520000000002,
+      "timestamp": "Friday, 11 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RCIENUSDT",
+      "base": "RCIEN",
+      "action": "SELL",
+      "entry": 229.54,
+      "sl": 234.70199999999997,
+      "tp1": 225.9266,
+      "tp2": 222.31320000000002,
+      "timestamp": "Friday, 11 Dec 2026, 13:35 WIB"
+    }
   ]
 }
