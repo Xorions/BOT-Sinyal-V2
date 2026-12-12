@@ -12088,5 +12088,47 @@
       "tp2": 280.1694,
       "timestamp": "Saturday, 12 Dec 2026, 13:35 WIB"
     }
+  ],
+  "2026-12-12 19:16": [
+    {
+      "symbol": "RTEVAUSDT",
+      "base": "RTEVA",
+      "action": "SELL",
+      "entry": 37.0,
+      "sl": 37.732859999999995,
+      "tp1": 36.486998,
+      "tp2": 35.97399600000001,
+      "timestamp": "Saturday, 12 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RIWBUSDT",
+      "base": "RIWB",
+      "action": "SELL",
+      "entry": 386.6,
+      "sl": 393.17220000000003,
+      "tp1": 381.99946,
+      "tp2": 377.39892000000003,
+      "timestamp": "Saturday, 12 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RLINUSDT",
+      "base": "RLIN",
+      "action": "SELL",
+      "entry": 503.75,
+      "sl": 513.5049069999999,
+      "tp1": 496.92156510000007,
+      "tp2": 490.09313020000013,
+      "timestamp": "Saturday, 12 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RCBUSDT",
+      "base": "RCB",
+      "action": "SELL",
+      "entry": 356.13,
+      "sl": 362.18421,
+      "tp1": 351.892053,
+      "tp2": 347.65410599999996,
+      "timestamp": "Saturday, 12 Dec 2026, 19:05 WIB"
+    }
   ]
 }
