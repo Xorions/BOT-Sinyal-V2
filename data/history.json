@@ -12130,5 +12130,57 @@
       "tp2": 347.65410599999996,
       "timestamp": "Saturday, 12 Dec 2026, 19:05 WIB"
     }
+  ],
+  "2026-12-13 13:44": [
+    {
+      "symbol": "RPCARUSDT",
+      "base": "RPCAR",
+      "action": "SELL",
+      "entry": 107.58,
+      "sl": 109.40886,
+      "tp1": 106.299798,
+      "tp2": 105.01959599999999,
+      "timestamp": "Sunday, 13 Dec 2026, 13:34 WIB"
+    },
+    {
+      "symbol": "RMUBUSDT",
+      "base": "RMUB",
+      "action": "SELL",
+      "entry": 102.51,
+      "sl": 104.25267000000001,
+      "tp1": 101.290131,
+      "tp2": 100.070262,
+      "timestamp": "Sunday, 13 Dec 2026, 13:34 WIB"
+    },
+    {
+      "symbol": "RROSTUSDT",
+      "base": "RROST",
+      "action": "SELL",
+      "entry": 190.33,
+      "sl": 194.76253999999997,
+      "tp1": 187.22722200000004,
+      "tp2": 184.12444400000007,
+      "timestamp": "Sunday, 13 Dec 2026, 13:34 WIB"
+    },
+    {
+      "symbol": "RESTCUSDT",
+      "base": "RESTC",
+      "action": "SELL",
+      "entry": 76.27,
+      "sl": 78.08354999999999,
+      "tp1": 75.00051500000001,
+      "tp2": 73.73103,
+      "timestamp": "Sunday, 13 Dec 2026, 13:34 WIB"
+    },
+    {
+      "symbol": "RSREUSDT",
+      "base": "RSRE",
+      "action": "SELL",
+      "entry": 76.66,
+      "sl": 79.84882999999999,
+      "tp1": 74.427819,
+      "tp2": 72.195638,
+      "timestamp": "Sunday, 13 Dec 2026, 13:34 WIB"
+    }
   ]
 }
