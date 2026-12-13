@@ -12182,5 +12182,57 @@
       "tp2": 72.195638,
       "timestamp": "Sunday, 13 Dec 2026, 13:34 WIB"
     }
+  ],
+  "2026-12-13 19:16": [
+    {
+      "symbol": "RBTSGUSDT",
+      "base": "RBTSG",
+      "action": "SELL",
+      "entry": 66.18,
+      "sl": 67.75176,
+      "tp1": 65.079768,
+      "tp2": 63.97953600000001,
+      "timestamp": "Sunday, 13 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RAMGNUSDT",
+      "base": "RAMGN",
+      "action": "SELL",
+      "entry": 472.9,
+      "sl": 480.9393,
+      "tp1": 467.27248999999995,
+      "tp2": 461.6449799999999,
+      "timestamp": "Sunday, 13 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RXLPUSDT",
+      "base": "RXLP",
+      "action": "SELL",
+      "entry": 89.31,
+      "sl": 90.82827,
+      "tp1": 88.24721100000001,
+      "tp2": 87.184422,
+      "timestamp": "Sunday, 13 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "REQIXUSDT",
+      "base": "REQIX",
+      "action": "SELL",
+      "entry": 985.82,
+      "sl": 1005.07621,
+      "tp1": 972.3406530000001,
+      "tp2": 958.8613060000002,
+      "timestamp": "Sunday, 13 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RFASTUSDT",
+      "base": "RFAST",
+      "action": "SELL",
+      "entry": 51.96,
+      "sl": 52.84332,
+      "tp1": 51.341676,
+      "tp2": 50.723352000000006,
+      "timestamp": "Sunday, 13 Dec 2026, 19:05 WIB"
+    }
   ]
 }
