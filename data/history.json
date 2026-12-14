@@ -12286,5 +12286,57 @@
       "tp2": 313.3602,
       "timestamp": "Monday, 14 Dec 2026, 13:34 WIB"
     }
+  ],
+  "2026-12-14 19:16": [
+    {
+      "symbol": "RELSUSDT",
+      "base": "RELS",
+      "action": "SELL",
+      "entry": 62.28,
+      "sl": 63.33876,
+      "tp1": 61.538868,
+      "tp2": 60.797736,
+      "timestamp": "Monday, 14 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RINTCUSDT",
+      "base": "RINTC",
+      "action": "SELL",
+      "entry": 54.45,
+      "sl": 55.37565,
+      "tp1": 53.80204500000001,
+      "tp2": 53.154090000000004,
+      "timestamp": "Monday, 14 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RSPYUSDT",
+      "base": "RSPY",
+      "action": "SELL",
+      "entry": 707.59,
+      "sl": 719.6190300000001,
+      "tp1": 699.169679,
+      "tp2": 690.749358,
+      "timestamp": "Monday, 14 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "REHCUSDT",
+      "base": "REHC",
+      "action": "SELL",
+      "entry": 132.02,
+      "sl": 134.26434,
+      "tp1": 130.44896200000002,
+      "tp2": 128.877924,
+      "timestamp": "Monday, 14 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RQLDUSDT",
+      "base": "RQLD",
+      "action": "SELL",
+      "entry": 69.26,
+      "sl": 70.43742,
+      "tp1": 68.43580600000001,
+      "tp2": 67.61161200000001,
+      "timestamp": "Monday, 14 Dec 2026, 19:05 WIB"
+    }
   ]
 }
