@@ -12234,5 +12234,57 @@
       "tp2": 50.723352000000006,
       "timestamp": "Sunday, 13 Dec 2026, 19:05 WIB"
     }
+  ],
+  "2026-12-14 13:44": [
+    {
+      "symbol": "RDRIUSDT",
+      "base": "RDRI",
+      "action": "SELL",
+      "entry": 233.01,
+      "sl": 236.97117,
+      "tp1": 230.237181,
+      "tp2": 227.46436199999997,
+      "timestamp": "Monday, 14 Dec 2026, 13:34 WIB"
+    },
+    {
+      "symbol": "RCMIUSDT",
+      "base": "RCMI",
+      "action": "SELL",
+      "entry": 422.66,
+      "sl": 429.84522000000004,
+      "tp1": 417.63034600000003,
+      "tp2": 412.600692,
+      "timestamp": "Monday, 14 Dec 2026, 13:34 WIB"
+    },
+    {
+      "symbol": "RULTAUSDT",
+      "base": "RULTA",
+      "action": "SELL",
+      "entry": 635.0,
+      "sl": 645.795,
+      "tp1": 627.4435000000001,
+      "tp2": 619.8870000000001,
+      "timestamp": "Monday, 14 Dec 2026, 13:34 WIB"
+    },
+    {
+      "symbol": "RHTOUSDT",
+      "base": "RHTO",
+      "action": "SELL",
+      "entry": 58.51,
+      "sl": 59.50467,
+      "tp1": 57.813731,
+      "tp2": 57.117461999999996,
+      "timestamp": "Monday, 14 Dec 2026, 13:34 WIB"
+    },
+    {
+      "symbol": "RAONUSDT",
+      "base": "RAON",
+      "action": "SELL",
+      "entry": 321.0,
+      "sl": 326.457,
+      "tp1": 317.1801,
+      "tp2": 313.3602,
+      "timestamp": "Monday, 14 Dec 2026, 13:34 WIB"
+    }
   ]
 }
