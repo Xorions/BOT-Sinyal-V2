@@ -12338,5 +12338,57 @@
       "tp2": 67.61161200000001,
       "timestamp": "Monday, 14 Dec 2026, 19:05 WIB"
     }
+  ],
+  "2026-12-15 13:44": [
+    {
+      "symbol": "RTMOUSDT",
+      "base": "RTMO",
+      "action": "SELL",
+      "entry": 663.0,
+      "sl": 679.538518,
+      "tp1": 651.4230374,
+      "tp2": 639.8460748000001,
+      "timestamp": "Tuesday, 15 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RIEFAUSDT",
+      "base": "RIEFA",
+      "action": "SELL",
+      "entry": 90.88,
+      "sl": 92.42496,
+      "tp1": 89.79852799999999,
+      "tp2": 88.71705599999999,
+      "timestamp": "Tuesday, 15 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RIWDUSDT",
+      "base": "RIWD",
+      "action": "SELL",
+      "entry": 246.34,
+      "sl": 250.52778,
+      "tp1": 243.408554,
+      "tp2": 240.477108,
+      "timestamp": "Tuesday, 15 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RIWBUSDT",
+      "base": "RIWB",
+      "action": "SELL",
+      "entry": 383.0,
+      "sl": 389.511,
+      "tp1": 378.4423,
+      "tp2": 373.8846,
+      "timestamp": "Tuesday, 15 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RSCHDUSDT",
+      "base": "RSCHD",
+      "action": "SELL",
+      "entry": 33.84,
+      "sl": 34.41528,
+      "tp1": 33.437304000000005,
+      "tp2": 33.034608000000006,
+      "timestamp": "Tuesday, 15 Dec 2026, 13:35 WIB"
+    }
   ]
 }
