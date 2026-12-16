@@ -12390,5 +12390,57 @@
       "tp2": 33.034608000000006,
       "timestamp": "Tuesday, 15 Dec 2026, 13:35 WIB"
     }
+  ],
+  "2026-12-16 13:45": [
+    {
+      "symbol": "RGOOGUSDT",
+      "base": "RGOOG",
+      "action": "SELL",
+      "entry": 259.98,
+      "sl": 264.39966000000004,
+      "tp1": 256.886238,
+      "tp2": 253.792476,
+      "timestamp": "Wednesday, 16 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RKOUSDT",
+      "base": "RKO",
+      "action": "SELL",
+      "entry": 93.13,
+      "sl": 94.71320999999999,
+      "tp1": 92.021753,
+      "tp2": 90.913506,
+      "timestamp": "Wednesday, 16 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RGOOGLUSDT",
+      "base": "RGOOGL",
+      "action": "SELL",
+      "entry": 263.61,
+      "sl": 268.09137000000004,
+      "tp1": 260.47304099999997,
+      "tp2": 257.336082,
+      "timestamp": "Wednesday, 16 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RPGUSDT",
+      "base": "RPG",
+      "action": "SELL",
+      "entry": 172.01,
+      "sl": 174.93417,
+      "tp1": 169.963081,
+      "tp2": 167.91616199999999,
+      "timestamp": "Wednesday, 16 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RVEAUSDT",
+      "base": "RVEA",
+      "action": "SELL",
+      "entry": 64.25,
+      "sl": 65.34225,
+      "tp1": 63.48542499999999,
+      "tp2": 62.72084999999999,
+      "timestamp": "Wednesday, 16 Dec 2026, 13:35 WIB"
+    }
   ]
 }
