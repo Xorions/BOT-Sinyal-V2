@@ -12546,5 +12546,57 @@
       "tp2": 88.189908,
       "timestamp": "Thursday, 17 Dec 2026, 13:35 WIB"
     }
+  ],
+  "2026-12-17 19:18": [
+    {
+      "symbol": "RLQDUSDT",
+      "base": "RLQD",
+      "action": "SELL",
+      "entry": 103.4,
+      "sl": 105.15780000000001,
+      "tp1": 102.16954,
+      "tp2": 100.93908,
+      "timestamp": "Thursday, 17 Dec 2026, 19:06 WIB"
+    },
+    {
+      "symbol": "RVTEBUSDT",
+      "base": "RVTEB",
+      "action": "SELL",
+      "entry": 48.05,
+      "sl": 48.86685,
+      "tp1": 47.478204999999996,
+      "tp2": 46.906409999999994,
+      "timestamp": "Thursday, 17 Dec 2026, 19:06 WIB"
+    },
+    {
+      "symbol": "RTMUSUSDT",
+      "base": "RTMUS",
+      "action": "SELL",
+      "entry": 153.48,
+      "sl": 156.08916,
+      "tp1": 151.65358799999998,
+      "tp2": 149.82717599999998,
+      "timestamp": "Thursday, 17 Dec 2026, 19:06 WIB"
+    },
+    {
+      "symbol": "RRTXUSDT",
+      "base": "RRTX",
+      "action": "SELL",
+      "entry": 196.61,
+      "sl": 199.95237,
+      "tp1": 194.27034100000003,
+      "tp2": 191.93068200000002,
+      "timestamp": "Thursday, 17 Dec 2026, 19:06 WIB"
+    },
+    {
+      "symbol": "RVZUSDT",
+      "base": "RVZ",
+      "action": "SELL",
+      "entry": 47.59,
+      "sl": 48.39903,
+      "tp1": 47.023679,
+      "tp2": 46.457358000000006,
+      "timestamp": "Thursday, 17 Dec 2026, 19:06 WIB"
+    }
   ]
 }
