@@ -12717,5 +12717,57 @@
     }
   ],
   "2026-12-20 13:46": [],
-  "2026-12-20 19:16": []
+  "2026-12-20 19:16": [],
+  "2026-12-21 13:45": [
+    {
+      "symbol": "RFOXUSDT",
+      "base": "RFOX",
+      "action": "SELL",
+      "entry": 61.15,
+      "sl": 62.18955,
+      "tp1": 60.422315,
+      "tp2": 59.694630000000004,
+      "timestamp": "Monday, 21 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "REFXUSDT",
+      "base": "REFX",
+      "action": "SELL",
+      "entry": 167.62,
+      "sl": 170.46954,
+      "tp1": 165.625322,
+      "tp2": 163.63064400000002,
+      "timestamp": "Monday, 21 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RSTEUSDT",
+      "base": "RSTE",
+      "action": "SELL",
+      "entry": 248.74,
+      "sl": 252.96858,
+      "tp1": 245.77999400000002,
+      "tp2": 242.81998800000002,
+      "timestamp": "Monday, 21 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RTRUUSDT",
+      "base": "RTRU",
+      "action": "SELL",
+      "entry": 70.21,
+      "sl": 71.40356999999999,
+      "tp1": 69.374501,
+      "tp2": 68.539002,
+      "timestamp": "Monday, 21 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RPOOLUSDT",
+      "base": "RPOOL",
+      "action": "SELL",
+      "entry": 200.11,
+      "sl": 203.51187000000002,
+      "tp1": 197.72869100000003,
+      "tp2": 195.347382,
+      "timestamp": "Monday, 21 Dec 2026, 13:35 WIB"
+    }
+  ]
 }
