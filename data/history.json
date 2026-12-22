@@ -12873,5 +12873,57 @@
       "tp2": 55.360302000000004,
       "timestamp": "Tuesday, 22 Dec 2026, 13:35 WIB"
     }
+  ],
+  "2026-12-22 19:15": [
+    {
+      "symbol": "RTLTUSDT",
+      "base": "RTLT",
+      "action": "SELL",
+      "entry": 79.92,
+      "sl": 81.27864,
+      "tp1": 78.968952,
+      "tp2": 78.01790400000002,
+      "timestamp": "Tuesday, 22 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RVWOUSDT",
+      "base": "RVWO",
+      "action": "SELL",
+      "entry": 52.15,
+      "sl": 53.03655,
+      "tp1": 51.529415,
+      "tp2": 50.90883,
+      "timestamp": "Tuesday, 22 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RBABAUSDT",
+      "base": "RBABA",
+      "action": "SELL",
+      "entry": 83.18,
+      "sl": 84.59406000000001,
+      "tp1": 82.190158,
+      "tp2": 81.200316,
+      "timestamp": "Tuesday, 22 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RWDCUSDT",
+      "base": "RWDC",
+      "action": "SELL",
+      "entry": 348.4,
+      "sl": 357.22848,
+      "tp1": 342.220064,
+      "tp2": 336.040128,
+      "timestamp": "Tuesday, 22 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RAMATUSDT",
+      "base": "RAMAT",
+      "action": "SELL",
+      "entry": 300.33,
+      "sl": 309.71637,
+      "tp1": 293.759541,
+      "tp2": 287.189082,
+      "timestamp": "Tuesday, 22 Dec 2026, 19:05 WIB"
+    }
   ]
 }
