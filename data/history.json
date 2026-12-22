@@ -12821,5 +12821,57 @@
       "tp2": 36.490356,
       "timestamp": "Monday, 21 Dec 2026, 19:06 WIB"
     }
+  ],
+  "2026-12-22 13:45": [
+    {
+      "symbol": "RMDTUSDT",
+      "base": "RMDT",
+      "action": "SELL",
+      "entry": 92.72,
+      "sl": 94.29624,
+      "tp1": 91.616632,
+      "tp2": 90.513264,
+      "timestamp": "Tuesday, 22 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RCORUSDT",
+      "base": "RCOR",
+      "action": "SELL",
+      "entry": 350.14,
+      "sl": 356.09238,
+      "tp1": 345.97333399999997,
+      "tp2": 341.806668,
+      "timestamp": "Tuesday, 22 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RWMUSDT",
+      "base": "RWM",
+      "action": "SELL",
+      "entry": 234.87,
+      "sl": 238.86279000000002,
+      "tp1": 232.07504699999998,
+      "tp2": 229.280094,
+      "timestamp": "Tuesday, 22 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RUSHYUSDT",
+      "base": "RUSHY",
+      "action": "SELL",
+      "entry": 34.87,
+      "sl": 35.46279,
+      "tp1": 34.040093999999996,
+      "tp2": 34.0,
+      "timestamp": "Tuesday, 22 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "REEMUSDT",
+      "base": "REEM",
+      "action": "SELL",
+      "entry": 56.71,
+      "sl": 57.67407,
+      "tp1": 56.035151,
+      "tp2": 55.360302000000004,
+      "timestamp": "Tuesday, 22 Dec 2026, 13:35 WIB"
+    }
   ]
 }
