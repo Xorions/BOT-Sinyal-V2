@@ -12977,5 +12977,57 @@
       "tp2": 389.884518,
       "timestamp": "Wednesday, 23 Dec 2026, 13:36 WIB"
     }
+  ],
+  "2026-12-23 19:15": [
+    {
+      "symbol": "RSKHYUSDT",
+      "base": "RSKHY",
+      "action": "SELL",
+      "entry": 124.84,
+      "sl": 126.96228,
+      "tp1": 123.354404,
+      "tp2": 121.868808,
+      "timestamp": "Wednesday, 23 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RMUUSDT",
+      "base": "RMU",
+      "action": "SELL",
+      "entry": 770.0,
+      "sl": 783.09,
+      "tp1": 760.837,
+      "tp2": 751.674,
+      "timestamp": "Wednesday, 23 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RVRTUSDT",
+      "base": "RVRT",
+      "action": "SELL",
+      "entry": 180.88,
+      "sl": 183.95496,
+      "tp1": 178.727528,
+      "tp2": 176.575056,
+      "timestamp": "Wednesday, 23 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RSNDKUSDT",
+      "base": "RSNDK",
+      "action": "SELL",
+      "entry": 85.86,
+      "sl": 87.31962,
+      "tp1": 84.838266,
+      "tp2": 83.816532,
+      "timestamp": "Wednesday, 23 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RSOXXUSDT",
+      "base": "RSOXX",
+      "action": "SELL",
+      "entry": 139.26,
+      "sl": 141.62742,
+      "tp1": 137.602806,
+      "tp2": 135.94561199999998,
+      "timestamp": "Wednesday, 23 Dec 2026, 19:05 WIB"
+    }
   ]
 }
