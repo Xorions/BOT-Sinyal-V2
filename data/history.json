@@ -12925,5 +12925,57 @@
       "tp2": 287.189082,
       "timestamp": "Tuesday, 22 Dec 2026, 19:05 WIB"
     }
+  ],
+  "2026-12-23 13:47": [
+    {
+      "symbol": "RTJXUSDT",
+      "base": "RTJX",
+      "action": "SELL",
+      "entry": 136.69,
+      "sl": 139.01373,
+      "tp1": 135.063389,
+      "tp2": 133.43677799999998,
+      "timestamp": "Wednesday, 23 Dec 2026, 13:36 WIB"
+    },
+    {
+      "symbol": "RQCOMUSDT",
+      "base": "RQCOM",
+      "action": "SELL",
+      "entry": 159.86,
+      "sl": 162.57762000000002,
+      "tp1": 157.95766600000002,
+      "tp2": 156.055332,
+      "timestamp": "Wednesday, 23 Dec 2026, 13:36 WIB"
+    },
+    {
+      "symbol": "RGSUSDT",
+      "base": "RGS",
+      "action": "SELL",
+      "entry": 809.0,
+      "sl": 822.753,
+      "tp1": 799.3729,
+      "tp2": 789.7457999999999,
+      "timestamp": "Wednesday, 23 Dec 2026, 13:36 WIB"
+    },
+    {
+      "symbol": "RHLTUSDT",
+      "base": "RHLT",
+      "action": "SELL",
+      "entry": 348.96,
+      "sl": 354.89232,
+      "tp1": 344.807376,
+      "tp2": 340.654752,
+      "timestamp": "Wednesday, 23 Dec 2026, 13:36 WIB"
+    },
+    {
+      "symbol": "RMARUSDT",
+      "base": "RMAR",
+      "action": "SELL",
+      "entry": 399.39,
+      "sl": 406.17963,
+      "tp1": 394.637259,
+      "tp2": 389.884518,
+      "timestamp": "Wednesday, 23 Dec 2026, 13:36 WIB"
+    }
   ]
 }
