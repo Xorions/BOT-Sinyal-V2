@@ -13029,5 +13029,57 @@
       "tp2": 135.94561199999998,
       "timestamp": "Wednesday, 23 Dec 2026, 19:05 WIB"
     }
+  ],
+  "2026-12-24 13:46": [
+    {
+      "symbol": "RCOSTUSDT",
+      "base": "RCOST",
+      "action": "BUY",
+      "entry": 1048.52,
+      "sl": 1030.69516,
+      "tp1": 1060.997388,
+      "tp2": 1073.474776,
+      "timestamp": "Thursday, 24 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RAMZNUSDT",
+      "base": "RAMZN",
+      "action": "BUY",
+      "entry": 274.33,
+      "sl": 269.66639,
+      "tp1": 277.59452699999997,
+      "tp2": 280.859054,
+      "timestamp": "Thursday, 24 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RMETAUSDT",
+      "base": "RMETA",
+      "action": "BUY",
+      "entry": 732.32,
+      "sl": 719.8705600000001,
+      "tp1": 741.034608,
+      "tp2": 749.749216,
+      "timestamp": "Thursday, 24 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RIEMGUSDT",
+      "base": "RIEMG",
+      "action": "SELL",
+      "entry": 68.82,
+      "sl": 69.98993999999999,
+      "tp1": 68.001042,
+      "tp2": 67.182084,
+      "timestamp": "Thursday, 24 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RWMTUSDT",
+      "base": "RWMT",
+      "action": "BUY",
+      "entry": 123.81,
+      "sl": 121.70523,
+      "tp1": 125.283339,
+      "tp2": 126.75667800000001,
+      "timestamp": "Thursday, 24 Dec 2026, 13:35 WIB"
+    }
   ]
 }
