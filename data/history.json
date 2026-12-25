@@ -13133,5 +13133,57 @@
       "tp2": 237.33731600000002,
       "timestamp": "Thursday, 24 Dec 2026, 19:05 WIB"
     }
+  ],
+  "2026-12-25 13:45": [
+    {
+      "symbol": "RWFCUSDT",
+      "base": "RWFC",
+      "action": "BUY",
+      "entry": 79.94,
+      "sl": 78.58102,
+      "tp1": 80.891286,
+      "tp2": 81.842572,
+      "timestamp": "Friday, 25 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RAALUSDT",
+      "base": "RAAL",
+      "action": "BUY",
+      "entry": 12.31,
+      "sl": 12.10073,
+      "tp1": 12.456489000000001,
+      "tp2": 12.602978,
+      "timestamp": "Friday, 25 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RCATUSDT",
+      "base": "RCAT",
+      "action": "BUY",
+      "entry": 588.35,
+      "sl": 578.3480500000001,
+      "tp1": 595.351365,
+      "tp2": 602.35273,
+      "timestamp": "Friday, 25 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RBMNRUSDT",
+      "base": "RBMNR",
+      "action": "BUY",
+      "entry": 13.68,
+      "sl": 13.44744,
+      "tp1": 13.842792,
+      "tp2": 14.005583999999999,
+      "timestamp": "Friday, 25 Dec 2026, 13:35 WIB"
+    },
+    {
+      "symbol": "RCOPUSDT",
+      "base": "RCOP",
+      "action": "BUY",
+      "entry": 136.89,
+      "sl": 134.56286999999998,
+      "tp1": 138.518991,
+      "tp2": 140.147982,
+      "timestamp": "Friday, 25 Dec 2026, 13:35 WIB"
+    }
   ]
 }
