@@ -13365,5 +13365,57 @@
       "tp2": 725.101836,
       "timestamp": "Monday, 28 Dec 2026, 13:36 WIB"
     }
+  ],
+  "2026-12-28 19:15": [
+    {
+      "symbol": "RKLACUSDT",
+      "base": "RKLAC",
+      "action": "SELL",
+      "entry": 135.4,
+      "sl": 138.36906559999997,
+      "tp1": 133.32165408000003,
+      "tp2": 131.24330816000005,
+      "timestamp": "Monday, 28 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RSOXXUSDT",
+      "base": "RSOXX",
+      "action": "SELL",
+      "entry": 138.15,
+      "sl": 140.49855,
+      "tp1": 136.50601500000002,
+      "tp2": 134.86203000000003,
+      "timestamp": "Monday, 28 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RSMHUSDT",
+      "base": "RSMH",
+      "action": "SELL",
+      "entry": 438.52,
+      "sl": 445.97484,
+      "tp1": 433.301612,
+      "tp2": 428.083224,
+      "timestamp": "Monday, 28 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RRKLBUSDT",
+      "base": "RRKLB",
+      "action": "SELL",
+      "entry": 54.57,
+      "sl": 55.49769,
+      "tp1": 53.920617,
+      "tp2": 53.271234,
+      "timestamp": "Monday, 28 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RGOOGLUSDT",
+      "base": "RGOOGL",
+      "action": "SELL",
+      "entry": 287.15,
+      "sl": 292.03155,
+      "tp1": 283.732915,
+      "tp2": 280.31582999999995,
+      "timestamp": "Monday, 28 Dec 2026, 19:05 WIB"
+    }
   ]
 }
