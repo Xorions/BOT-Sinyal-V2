@@ -13313,5 +13313,57 @@
       "tp2": 140.147982,
       "timestamp": "Sunday, 27 Dec 2026, 19:05 WIB"
     }
+  ],
+  "2026-12-28 13:45": [
+    {
+      "symbol": "RIGIBUSDT",
+      "base": "RIGIB",
+      "action": "SELL",
+      "entry": 50.6,
+      "sl": 51.4602,
+      "tp1": 49.99786,
+      "tp2": 49.395720000000004,
+      "timestamp": "Monday, 28 Dec 2026, 13:36 WIB"
+    },
+    {
+      "symbol": "RBJUSDT",
+      "base": "RBJ",
+      "action": "SELL",
+      "entry": 95.61,
+      "sl": 97.23537,
+      "tp1": 94.472241,
+      "tp2": 93.334482,
+      "timestamp": "Monday, 28 Dec 2026, 13:36 WIB"
+    },
+    {
+      "symbol": "RJUSDT",
+      "base": "RJ",
+      "action": "SELL",
+      "entry": 146.76,
+      "sl": 149.25492,
+      "tp1": 145.013556,
+      "tp2": 143.26711199999997,
+      "timestamp": "Monday, 28 Dec 2026, 13:36 WIB"
+    },
+    {
+      "symbol": "RURBNUSDT",
+      "base": "RURBN",
+      "action": "SELL",
+      "entry": 67.21,
+      "sl": 68.35257,
+      "tp1": 66.41020099999999,
+      "tp2": 65.61040199999998,
+      "timestamp": "Monday, 28 Dec 2026, 13:36 WIB"
+    },
+    {
+      "symbol": "RMUUSDT",
+      "base": "RMU",
+      "action": "SELL",
+      "entry": 742.78,
+      "sl": 755.40726,
+      "tp1": 733.940918,
+      "tp2": 725.101836,
+      "timestamp": "Monday, 28 Dec 2026, 13:36 WIB"
+    }
   ]
 }
