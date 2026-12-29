@@ -13469,5 +13469,57 @@
       "tp2": 151.60386000000003,
       "timestamp": "Tuesday, 29 Dec 2026, 13:37 WIB"
     }
+  ],
+  "2026-12-29 19:18": [
+    {
+      "symbol": "RCRDOUSDT",
+      "base": "RCRDO",
+      "action": "SELL",
+      "entry": 91.9,
+      "sl": 93.67518499999998,
+      "tp1": 90.65737050000001,
+      "tp2": 89.41474100000003,
+      "timestamp": "Tuesday, 29 Dec 2026, 19:06 WIB"
+    },
+    {
+      "symbol": "RHOODUSDT",
+      "base": "RHOOD",
+      "action": "SELL",
+      "entry": 73.38,
+      "sl": 74.62746,
+      "tp1": 72.506778,
+      "tp2": 71.63355599999998,
+      "timestamp": "Tuesday, 29 Dec 2026, 19:06 WIB"
+    },
+    {
+      "symbol": "RNBISUSDT",
+      "base": "RNBIS",
+      "action": "SELL",
+      "entry": 93.37,
+      "sl": 94.95729,
+      "tp1": 91.4988,
+      "tp2": 91.147794,
+      "timestamp": "Tuesday, 29 Dec 2026, 19:06 WIB"
+    },
+    {
+      "symbol": "RMSTRUSDT",
+      "base": "RMSTR",
+      "action": "SELL",
+      "entry": 62.85,
+      "sl": 63.91845,
+      "tp1": 62.102085,
+      "tp2": 61.35417,
+      "timestamp": "Tuesday, 29 Dec 2026, 19:06 WIB"
+    },
+    {
+      "symbol": "RRKLBUSDT",
+      "base": "RRKLB",
+      "action": "SELL",
+      "entry": 53.98,
+      "sl": 54.897659999999995,
+      "tp1": 53.337638,
+      "tp2": 52.695276,
+      "timestamp": "Tuesday, 29 Dec 2026, 19:06 WIB"
+    }
   ]
 }
