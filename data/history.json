@@ -13417,5 +13417,57 @@
       "tp2": 280.31582999999995,
       "timestamp": "Monday, 28 Dec 2026, 19:05 WIB"
     }
+  ],
+  "2026-12-29 13:48": [
+    {
+      "symbol": "RVCITUSDT",
+      "base": "RVCIT",
+      "action": "SELL",
+      "entry": 78.5,
+      "sl": 79.8345,
+      "tp1": 77.56585,
+      "tp2": 76.6317,
+      "timestamp": "Tuesday, 29 Dec 2026, 13:37 WIB"
+    },
+    {
+      "symbol": "RBABAUSDT",
+      "base": "RBABA",
+      "action": "SELL",
+      "entry": 83.22,
+      "sl": 84.63474,
+      "tp1": 82.229682,
+      "tp2": 81.23936400000001,
+      "timestamp": "Tuesday, 29 Dec 2026, 13:37 WIB"
+    },
+    {
+      "symbol": "RLQDUSDT",
+      "base": "RLQD",
+      "action": "SELL",
+      "entry": 102.82,
+      "sl": 104.56794,
+      "tp1": 101.596442,
+      "tp2": 100.372884,
+      "timestamp": "Tuesday, 29 Dec 2026, 13:37 WIB"
+    },
+    {
+      "symbol": "RHDUSDT",
+      "base": "RHD",
+      "action": "SELL",
+      "entry": 329.84,
+      "sl": 335.44728,
+      "tp1": 325.914904,
+      "tp2": 321.989808,
+      "timestamp": "Tuesday, 29 Dec 2026, 13:37 WIB"
+    },
+    {
+      "symbol": "RXBIUSDT",
+      "base": "RXBI",
+      "action": "SELL",
+      "entry": 155.3,
+      "sl": 157.9401,
+      "tp1": 153.45193000000003,
+      "tp2": 151.60386000000003,
+      "timestamp": "Tuesday, 29 Dec 2026, 13:37 WIB"
+    }
   ]
 }
