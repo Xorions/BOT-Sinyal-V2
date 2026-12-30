@@ -13521,5 +13521,57 @@
       "tp2": 52.695276,
       "timestamp": "Tuesday, 29 Dec 2026, 19:06 WIB"
     }
+  ],
+  "2026-12-30 13:47": [
+    {
+      "symbol": "RMUBUSDT",
+      "base": "RMUB",
+      "action": "BUY",
+      "entry": 102.37,
+      "sl": 100.62971,
+      "tp1": 103.58820300000001,
+      "tp2": 104.80640600000001,
+      "timestamp": "Wednesday, 30 Dec 2026, 13:36 WIB"
+    },
+    {
+      "symbol": "RPGRUSDT",
+      "base": "RPGR",
+      "action": "BUY",
+      "entry": 232.77,
+      "sl": 228.81291000000002,
+      "tp1": 235.539963,
+      "tp2": 238.309926,
+      "timestamp": "Wednesday, 30 Dec 2026, 13:36 WIB"
+    },
+    {
+      "symbol": "RVXUSUSDT",
+      "base": "RVXUS",
+      "action": "BUY",
+      "entry": 78.41,
+      "sl": 77.07703,
+      "tp1": 79.343079,
+      "tp2": 80.276158,
+      "timestamp": "Wednesday, 30 Dec 2026, 13:36 WIB"
+    },
+    {
+      "symbol": "RCATUSDT",
+      "base": "RCAT",
+      "action": "BUY",
+      "entry": 585.79,
+      "sl": 575.8315699999999,
+      "tp1": 592.760901,
+      "tp2": 599.731802,
+      "timestamp": "Wednesday, 30 Dec 2026, 13:36 WIB"
+    },
+    {
+      "symbol": "RTLTUSDT",
+      "base": "RTLT",
+      "action": "SELL",
+      "entry": 79.35,
+      "sl": 80.69895,
+      "tp1": 78.40573499999999,
+      "tp2": 77.46146999999999,
+      "timestamp": "Wednesday, 30 Dec 2026, 13:36 WIB"
+    }
   ]
 }
