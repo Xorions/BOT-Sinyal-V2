@@ -13573,5 +13573,57 @@
       "tp2": 77.46146999999999,
       "timestamp": "Wednesday, 30 Dec 2026, 13:36 WIB"
     }
+  ],
+  "2026-12-30 19:15": [
+    {
+      "symbol": "RUNHUSDT",
+      "base": "RUNH",
+      "action": "BUY",
+      "entry": 354.07,
+      "sl": 348.05081,
+      "tp1": 358.283433,
+      "tp2": 362.49686599999995,
+      "timestamp": "Wednesday, 30 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RSOXSUSDT",
+      "base": "RSOXS",
+      "action": "SELL",
+      "entry": 37.31,
+      "sl": 37.94427,
+      "tp1": 36.866011,
+      "tp2": 36.422022,
+      "timestamp": "Wednesday, 30 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RMRKUSDT",
+      "base": "RMRK",
+      "action": "SELL",
+      "entry": 138.15,
+      "sl": 140.49855,
+      "tp1": 136.50601500000002,
+      "tp2": 134.86203000000003,
+      "timestamp": "Wednesday, 30 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RAMDUSDT",
+      "base": "RAMD",
+      "action": "BUY",
+      "entry": 480.94,
+      "sl": 472.76402,
+      "tp1": 486.663186,
+      "tp2": 492.386372,
+      "timestamp": "Wednesday, 30 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RVUSDT",
+      "base": "RV",
+      "action": "BUY",
+      "entry": 446.89,
+      "sl": 439.29287,
+      "tp1": 452.207991,
+      "tp2": 457.525982,
+      "timestamp": "Wednesday, 30 Dec 2026, 19:05 WIB"
+    }
   ]
 }
