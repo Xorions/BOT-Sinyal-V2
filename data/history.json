@@ -13677,5 +13677,57 @@
       "tp2": 167.08416,
       "timestamp": "Thursday, 31 Dec 2026, 13:36 WIB"
     }
+  ],
+  "2026-12-31 19:15": [
+    {
+      "symbol": "RSOFIUSDT",
+      "base": "RSOFI",
+      "action": "SELL",
+      "entry": 12.66,
+      "sl": 12.87522,
+      "tp1": 12.509346,
+      "tp2": 12.358692,
+      "timestamp": "Thursday, 31 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RTSMUSDT",
+      "base": "RTSM",
+      "action": "SELL",
+      "entry": 342.93,
+      "sl": 348.75981,
+      "tp1": 338.849133,
+      "tp2": 334.768266,
+      "timestamp": "Thursday, 31 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RNEMUSDT",
+      "base": "RNEM",
+      "action": "SELL",
+      "entry": 106.03,
+      "sl": 107.83251,
+      "tp1": 104.768243,
+      "tp2": 103.50648600000001,
+      "timestamp": "Thursday, 31 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RAEPUSDT",
+      "base": "RAEP",
+      "action": "SELL",
+      "entry": 124.13,
+      "sl": 126.24020999999999,
+      "tp1": 122.652853,
+      "tp2": 121.175706,
+      "timestamp": "Thursday, 31 Dec 2026, 19:05 WIB"
+    },
+    {
+      "symbol": "RCVSUSDT",
+      "base": "RCVS",
+      "action": "SELL",
+      "entry": 79.63,
+      "sl": 80.98371,
+      "tp1": 78.682403,
+      "tp2": 77.73480599999999,
+      "timestamp": "Thursday, 31 Dec 2026, 19:05 WIB"
+    }
   ]
 }
