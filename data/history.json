@@ -13625,5 +13625,57 @@
       "tp2": 457.525982,
       "timestamp": "Wednesday, 30 Dec 2026, 19:05 WIB"
     }
+  ],
+  "2026-12-31 13:48": [
+    {
+      "symbol": "RXLEUSDT",
+      "base": "RXLE",
+      "action": "BUY",
+      "entry": 63.08,
+      "sl": 62.007639999999995,
+      "tp1": 63.830652,
+      "tp2": 64.581304,
+      "timestamp": "Thursday, 31 Dec 2026, 13:36 WIB"
+    },
+    {
+      "symbol": "RIEFUSDT",
+      "base": "RIEF",
+      "action": "SELL",
+      "entry": 90.28,
+      "sl": 91.81476,
+      "tp1": 89.205668,
+      "tp2": 88.13133599999999,
+      "timestamp": "Thursday, 31 Dec 2026, 13:36 WIB"
+    },
+    {
+      "symbol": "RXLPUSDT",
+      "base": "RXLP",
+      "action": "SELL",
+      "entry": 87.94,
+      "sl": 89.43498,
+      "tp1": 86.893514,
+      "tp2": 85.847028,
+      "timestamp": "Thursday, 31 Dec 2026, 13:36 WIB"
+    },
+    {
+      "symbol": "RETNUSDT",
+      "base": "RETN",
+      "action": "SELL",
+      "entry": 330.22,
+      "sl": 335.83374000000003,
+      "tp1": 326.290382,
+      "tp2": 322.360764,
+      "timestamp": "Thursday, 31 Dec 2026, 13:36 WIB"
+    },
+    {
+      "symbol": "RXOMUSDT",
+      "base": "RXOM",
+      "action": "BUY",
+      "entry": 163.2,
+      "sl": 160.42559999999997,
+      "tp1": 165.14208,
+      "tp2": 167.08416,
+      "timestamp": "Thursday, 31 Dec 2026, 13:36 WIB"
+    }
   ]
 }
