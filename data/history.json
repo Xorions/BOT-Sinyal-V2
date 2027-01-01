@@ -13781,5 +13781,57 @@
       "tp2": 45.8814,
       "timestamp": "Friday, 01 Jan 2027, 13:34 WIB"
     }
+  ],
+  "2027-01-01 19:18": [
+    {
+      "symbol": "RTQQQUSDT",
+      "base": "RTQQQ",
+      "action": "SELL",
+      "entry": 50.09,
+      "sl": 50.94153,
+      "tp1": 48.89785800000001,
+      "tp2": 48.81,
+      "timestamp": "Friday, 01 Jan 2027, 19:06 WIB"
+    },
+    {
+      "symbol": "RSOXLUSDT",
+      "base": "RSOXL",
+      "action": "SELL",
+      "entry": 33.76,
+      "sl": 34.33392,
+      "tp1": 33.358256,
+      "tp2": 32.956512,
+      "timestamp": "Friday, 01 Jan 2027, 19:06 WIB"
+    },
+    {
+      "symbol": "RBEUSDT",
+      "base": "RBE",
+      "action": "SELL",
+      "entry": 205.68,
+      "sl": 209.17656,
+      "tp1": 203.11,
+      "tp2": 200.78481600000003,
+      "timestamp": "Friday, 01 Jan 2027, 19:06 WIB"
+    },
+    {
+      "symbol": "RBABAUSDT",
+      "base": "RBABA",
+      "action": "SELL",
+      "entry": 81.89,
+      "sl": 83.28213,
+      "tp1": 80.915509,
+      "tp2": 79.94101800000001,
+      "timestamp": "Friday, 01 Jan 2027, 19:06 WIB"
+    },
+    {
+      "symbol": "RQQQUSDT",
+      "base": "RQQQ",
+      "action": "SELL",
+      "entry": 662.47,
+      "sl": 673.73199,
+      "tp1": 654.5866070000001,
+      "tp2": 646.7032140000001,
+      "timestamp": "Friday, 01 Jan 2027, 19:06 WIB"
+    }
   ]
 }
