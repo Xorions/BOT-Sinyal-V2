@@ -13729,5 +13729,57 @@
       "tp2": 77.73480599999999,
       "timestamp": "Thursday, 31 Dec 2026, 19:05 WIB"
     }
+  ],
+  "2027-01-01 13:45": [
+    {
+      "symbol": "RSOFIUSDT",
+      "base": "RSOFI",
+      "action": "SELL",
+      "entry": 12.58,
+      "sl": 12.79386,
+      "tp1": 12.430298,
+      "tp2": 12.280596,
+      "timestamp": "Friday, 01 Jan 2027, 13:34 WIB"
+    },
+    {
+      "symbol": "RGEVUSDT",
+      "base": "RGEV",
+      "action": "SELL",
+      "entry": 792.41,
+      "sl": 805.8809699999999,
+      "tp1": 782.980321,
+      "tp2": 773.550642,
+      "timestamp": "Friday, 01 Jan 2027, 13:34 WIB"
+    },
+    {
+      "symbol": "RTLTUSDT",
+      "base": "RTLT",
+      "action": "SELL",
+      "entry": 77.66,
+      "sl": 78.98022,
+      "tp1": 76.735846,
+      "tp2": 75.811692,
+      "timestamp": "Friday, 01 Jan 2027, 13:34 WIB"
+    },
+    {
+      "symbol": "RPMUSDT",
+      "base": "RPM",
+      "action": "SELL",
+      "entry": 183.36,
+      "sl": 186.47712,
+      "tp1": 181.178016,
+      "tp2": 178.996032,
+      "timestamp": "Friday, 01 Jan 2027, 13:34 WIB"
+    },
+    {
+      "symbol": "REQTUSDT",
+      "base": "REQT",
+      "action": "SELL",
+      "entry": 47.0,
+      "sl": 47.799,
+      "tp1": 46.4407,
+      "tp2": 45.8814,
+      "timestamp": "Friday, 01 Jan 2027, 13:34 WIB"
+    }
   ]
 }
