@@ -13885,5 +13885,47 @@
       "tp2": 66.166836,
       "timestamp": "Saturday, 02 Jan 2027, 13:36 WIB"
     }
+  ],
+  "2027-01-02 19:18": [
+    {
+      "symbol": "RPMUSDT",
+      "base": "RPM",
+      "action": "SELL",
+      "entry": 183.36,
+      "sl": 186.47712,
+      "tp1": 181.178016,
+      "tp2": 178.996032,
+      "timestamp": "Saturday, 02 Jan 2027, 19:06 WIB"
+    },
+    {
+      "symbol": "REQTUSDT",
+      "base": "REQT",
+      "action": "SELL",
+      "entry": 47.0,
+      "sl": 47.799,
+      "tp1": 46.4407,
+      "tp2": 45.8814,
+      "timestamp": "Saturday, 02 Jan 2027, 19:06 WIB"
+    },
+    {
+      "symbol": "RCARRUSDT",
+      "base": "RCARR",
+      "action": "SELL",
+      "entry": 47.49,
+      "sl": 48.29733,
+      "tp1": 46.924869,
+      "tp2": 46.359738,
+      "timestamp": "Saturday, 02 Jan 2027, 19:06 WIB"
+    },
+    {
+      "symbol": "RLYVUSDT",
+      "base": "RLYV",
+      "action": "SELL",
+      "entry": 185.5,
+      "sl": 191.25204,
+      "tp1": 181.473572,
+      "tp2": 177.447144,
+      "timestamp": "Saturday, 02 Jan 2027, 19:06 WIB"
+    }
   ]
 }
